@@ -1,0 +1,11 @@
+hello world
+this is a simple language model
+a language model learns from text
+it predicts the next word
+machine learning is fun
+learning happens step by step
+the model sees words again and again
+words create patterns
+patterns help prediction
+hello model
+hello learning
